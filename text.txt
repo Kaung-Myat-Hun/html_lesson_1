@@ -68,4 +68,23 @@ whole project
 
 git project initialize 
 
-git add 
+git add file / file path / .
+
+git commit "add project"
+
+project > github account < repository > link 
+git remote add origin url
+
+git configure 
+
+git config --global user.name "Kaung-Myat-Hun"
+git config --global user.email "github mail"
+
+branch > default master >
+master , main 
+develop , test , bate-thar
+
+branch change => git checkout "branch name"
+
+git push origin develop
+
