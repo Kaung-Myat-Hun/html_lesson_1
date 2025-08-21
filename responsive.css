@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 300px;
+    height: 300px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 40px;
+}
+.container div{
+    width: 45%;
+    height: 45%;
+    animation-name: updown;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+}
+.animate1{
+    animation-delay: 0s;
+    background-color: blue;
+}
+.animate2{
+    animation-delay: 1.5s;
+    background-color: red;
+}
+.animate3{
+    animation-delay: 4.5s;
+    background-color: yellow;
+}
+.animate4{
+    animation-delay: 3s;
+    background-color: green;
+}
+
+@media screen and (max-width: 800px) {
+    .container{
+        flex-wrap: nowrap;
+        flex-direction: column;
+    }
+}
+
+@keyframes updown {
+    0%{
+        transform: rotate(0deg);
+    }
+    50%{
+        transform: rotate(90deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}

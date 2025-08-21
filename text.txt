@@ -1,0 +1,71 @@
+flex => flex box 
+
+calc() <= calculation
+
+html tag 
+class 
+id
+parent to child 
+
+hr horizontal ruler 
+
+<div> display : flex , parent < gap 
+    <p></p>
+
+    <p></p>
+
+    <p></p>
+
+    <p></p>
+
+    <p></p>
+</div>
+
+jpg , jpeg , png , webp , svg 
+
+responsive => website 
+desktop pc , laptop , tablet ( iPad , tablet ) , mobile
+
+default 
+420 < mobile phone
+768 < tabelet 
+820 < large table 
+> 820 < 1200 computer ( small desktop , small laptop )
+1200 > large 
+
+@media 
+
+animation > 
+@keyframe {
+    0%{
+
+    }
+    100%{
+        left: 100px;
+    }
+}
+
+transform => 
+css => update 
+
+git > github > 
+git > 
+
+github.com < platform 
+gitlab 
+
+cli > command line interface 
+git version control system > cli 
+
+git version 
+
+git -v 
+git --version 
+
+ctrl + ` 
+
+whole project 
+
+git project initialize 
+
+git add 
