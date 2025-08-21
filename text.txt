@@ -87,4 +87,4 @@ develop , test , bate-thar
 branch change => git checkout "branch name"
 
 git push origin develop
-
+.gitignore
